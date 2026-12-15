@@ -1,5 +1,5 @@
 {% set name = "jupyter-resource-usage" %}
-{% set version = "1.3.0" %}
+{% set version = "1.3.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 14c248dc18b831515090a40b863ea68bef26c72a66a1d74beb8959f69a0c9e37
+  sha256: ae756ae599da7131745f9b3264ed4ecb375b1a2836d594bea1516fac24ad1815
 
 build:
   noarch: python
